@@ -1,5 +1,14 @@
 # MOSAIC ✳
 
+## Where MOSAIC lives now · December 2026
+
+**This repository remains the implementation source.** The central creative engineering hub is [suzyeastonca](https://github.com/suzyeaston/suzyeastonca), which serves a reviewed, vendored snapshot of MOSAIC at [suzyeaston.ca/mosaic/](https://www.suzyeaston.ca/mosaic/). This is not a completed source migration.
+
+- Implement and test new MOSAIC features here.
+- Update the site's [assets/mosaic/](https://github.com/suzyeaston/suzyeastonca/tree/main/assets/mosaic) and its [WordPress bridge](https://github.com/suzyeaston/suzyeastonca/blob/main/page-mosaic.php) through a separate integration PR after source QA.
+- Follow the [snapshot integration and QA guide](https://github.com/suzyeaston/suzyeastonca/blob/main/docs/mosaic-studio.md) and [project registry](https://github.com/suzyeaston/suzyeastonca/blob/main/projects.json). The site's deployment pipeline publishes the snapshot; merging here alone does not deploy it.
+- MOSAIC remains a browser-local instrument, independent of the native TOAST Audio Unit. Camera/mic takes and note layers are stored by browser origin; download important recordings before switching origins. Device audio/video sync and export QA remain necessary.
+
 **Free, local-first multitrack video recording for musicians.**
 
 An independent browser music tool by Suzy Easton, designed to complement the [audio Loop Lab](https://www.suzyeaston.ca/loop-lab/). Inspired by the *idea* of multiframe performance recording, not affiliated with Mixcord or Acapella.
@@ -110,7 +119,7 @@ Expected Pages URL after publication: `https://suzyeaston.github.io/mosaic-studi
 
 Preferred final URL: `https://www.suzyeaston.ca/mosaic/`.
 
-The production WordPress theme now vendors this app at `assets/mosaic/`, serves it from a virtual `/mosaic/` route, and deploys through the existing GitHub Actions theme pipeline. Update **both repos** for new releases; no GitHub Pages or manual WordPress dashboard page is needed. Source development remains here.
+The production WordPress theme now vendors this app at `assets/mosaic/`, serves it from a virtual `/mosaic/` route, and deploys through the existing GitHub Actions theme pipeline. Implement releases here, then vendor a reviewed snapshot through a separate hub PR; no GitHub Pages or manual WordPress dashboard page is needed. Source development remains here.
 
 ## Browser & audio limitations
 
